@@ -1,0 +1,12 @@
+fastapi[standard]
+uvicorn
+azure-cosmos
+slowapi
+cachetools
+pyjwt
+pydantic
+pydantic-settings
+python-dotenv
+bcrypt==3.2.2
+passlib[bcrypt]
+aiohttp
